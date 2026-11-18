@@ -13,3 +13,12 @@
 .g-track { background-image: repeating-linear-gradient(90deg, transparent 0, transparent calc(100% / var(--n) - 1px), var(--t-blue) calc(100% / var(--n) - 1px), var(--t-blue) calc(100% / var(--n))); }
 .voorbeeld-balk { background: var(--navy); color: #fff; text-align: center; font-size: .88rem; padding: 8px 16px; }
 .voorbeeld-balk a { color: var(--t-pink); font-weight: 700; }
+
+/* begintijd goed zichtbaar bovenaan blok en kaart */
+.g-track { height: 84px; }
+.g-head .g-track { height: 30px; }
+.blk .tijd { font-family: var(--head); font-weight: 700; font-size: .95rem; line-height: 1.1; margin-bottom: 2px; }
+.blk .tijd span { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 400; font-size: .72rem; opacity: .8; }
+.blk .t { -webkit-line-clamp: 2; }
+.scard .tijd { font-family: var(--head); font-weight: 700; font-size: 1.35rem; color: var(--navy); line-height: 1; }
+.scard .tijd span { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 400; font-size: .85rem; color: var(--muted); }

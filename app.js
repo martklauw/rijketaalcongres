@@ -155,7 +155,9 @@
     const left = (s.start - DAG_START) / DAG_LEN * 100, width = s.duur / DAG_LEN * 100;
     return `<button class="${cls}" data-open="${s.id}" style="${kleurVars(s)};left:calc(${left}% + 2px);width:calc(${width}% - 4px)"
       title="${esc(`${s.nr ? s.nr + '. ' : ''}${fmt(s.start)}–${fmt(s.eind)} · ${s.titel}${s.spreker ? ' · ' + s.spreker : ''} · ${dgInfo(s.doelgroep).omschrijving}`)}">
-      <div class="t">${nrTitel(s)}</div><div class="s">${fmt(s.start)}–${fmt(s.eind)}${s.spreker ? ' · ' + esc(s.spreker) : ''}</div></button>`;
+      ${CONFIG.tijdBovenaan
+        ? `<div class="tijd">${fmt(s.start)}<span> – ${fmt(s.eind)}</span></div><div class="t">${nrTitel(s)}</div>${s.spreker ? `<div class="s">${esc(s.spreker)}</div>` : ''}`
+        : `<div class="t">${nrTitel(s)}</div><div class="s">${fmt(s.start)}–${fmt(s.eind)}${s.spreker ? ' · ' + esc(s.spreker) : ''}</div>`}</button>`;
   }
 
   function renderGrid() {
@@ -190,8 +192,9 @@
       const herhaling = SESSIES.filter(x => x.key === s.key && x.id !== s.id);
       return `<article class="scard" style="${kleurVars(s)}">
         <div class="badges"><span class="badge">${esc(dgInfo(s.doelgroep).naam)}</span>${s.type ? `<span class="werkvorm">${esc(s.type)}</span>` : ''}</div>
+        ${CONFIG.tijdBovenaan ? `<div class="tijd">${fmt(s.start)}<span> – ${fmt(s.eind)} · ${s.duur} min</span></div>` : ''}
         <h3><button data-open="${s.id}">${nrTitel(s)}</button></h3>
-        <div class="meta"><span>🕒 ${fmt(s.start)}–${fmt(s.eind)} (${s.duur} min)</span><span>📍 ${esc(s.zaal)}${s.cap ? ` · ${s.cap} pl.` : ''}</span></div>
+        <div class="meta">${CONFIG.tijdBovenaan ? '' : `<span>🕒 ${fmt(s.start)}–${fmt(s.eind)} (${s.duur} min)</span>`}<span>📍 ${esc(s.zaal)}${s.cap ? ` · ${s.cap} pl.` : ''}</span></div>
         ${s.spreker ? `<div class="meta"><span>👤 ${esc(s.spreker)}</span></div>` : ''}
         ${s.samenvatting || s.beschrijving ? `<p class="summary">${esc(s.samenvatting || s.beschrijving.replace(/\*\*|^- /gm, ''))}</p>` : ''}
         ${s.fotoId || s.video ? `<div class="meta">${s.fotoId ? '<span>📷 Met foto</span>' : ''}${s.video ? '<span>🎬 Met video</span>' : ''}</div>` : ''}
