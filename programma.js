@@ -1,7 +1,7 @@
 // Programma Rijke Taal Congres 2027, overgenomen uit "Programma rijke taal congres 2027.pdf" (leidend document).
 // Wordt gebruikt zolang er nog geen nieuwere versie online staat, en als basis voor de lokale versie.
 window.STANDAARD_PROGRAMMA = {
- "versie": 4,
+ "versie": 5,
  "info": {
   "naam": "Rijke Taal Congres 2027",
   "ondertitel": "Taal is van ons allemaal",
@@ -102,6 +102,10 @@ window.STANDAARD_PROGRAMMA = {
  ],
  "zalen": [
   {
+   "naam": "Plenair",
+   "capaciteit": null
+  },
+  {
    "naam": "Rotterdam",
    "capaciteit": null
   },
@@ -199,6 +203,19 @@ window.STANDAARD_PROGRAMMA = {
   }
  ],
  "sessies": [
+  {
+   "id": "splenair",
+   "nr": "",
+   "zaal": "Plenair",
+   "start": "9:00",
+   "eind": "11:00",
+   "titel": "Plenair programma",
+   "type": "",
+   "spreker": "",
+   "doelgroep": "iedereen",
+   "sprekerDetail": "",
+   "beschrijving": "Het congres begint om 9.00 uur met film, muziek en inspirerende sprekers."
+  },
   {
    "id": "s1",
    "nr": "1",
@@ -1310,6 +1327,33 @@ window.STANDAARD_PROGRAMMA = {
      "spreker": "Wendie van der Aa"
     }
    }
+  },
+  {
+   "versie": 5,
+   "omschrijving": "Plenair programma 9.00-11.00 uur",
+   "nieuweZalen": [
+    {
+     "naam": "Plenair",
+     "capaciteit": null,
+     "positie": 0
+    }
+   ],
+   "nieuweSessies": [
+    {
+     "id": "splenair",
+     "nr": "",
+     "zaal": "Plenair",
+     "start": "9:00",
+     "eind": "11:00",
+     "titel": "Plenair programma",
+     "type": "",
+     "spreker": "",
+     "doelgroep": "iedereen",
+     "sprekerDetail": "",
+     "beschrijving": "Het congres begint om 9.00 uur met film, muziek en inspirerende sprekers."
+    }
+   ],
+   "sessies": {}
   }
  ]
 };

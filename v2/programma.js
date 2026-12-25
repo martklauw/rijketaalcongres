@@ -1,7 +1,7 @@
 // Versie 2 (voorbeeld): zelfde programma, met herschreven sessieteksten in één congresstijl
 // en doelgroepkleuren uit het BOOR-huisstijlhandboek (april 2025).
 window.STANDAARD_PROGRAMMA = {
- "versie": 4,
+ "versie": 5,
  "info": {
   "naam": "Rijke Taal Congres 2027",
   "ondertitel": "Taal is van ons allemaal",
@@ -103,6 +103,10 @@ window.STANDAARD_PROGRAMMA = {
  ],
  "zalen": [
   {
+   "naam": "Plenair",
+   "capaciteit": null
+  },
+  {
    "naam": "Rotterdam",
    "capaciteit": null
   },
@@ -200,6 +204,19 @@ window.STANDAARD_PROGRAMMA = {
   }
  ],
  "sessies": [
+  {
+   "id": "splenair",
+   "nr": "",
+   "zaal": "Plenair",
+   "start": "9:00",
+   "eind": "11:00",
+   "titel": "Plenair programma",
+   "type": "",
+   "spreker": "",
+   "doelgroep": "iedereen",
+   "sprekerDetail": "",
+   "beschrijving": "Het congres begint om 9.00 uur met film, muziek en inspirerende sprekers."
+  },
   {
    "id": "s1",
    "nr": "1",

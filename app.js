@@ -174,6 +174,7 @@
     }
     const grid = $('#grid');
     grid.style.setProperty('--n', n);
+    grid.style.minWidth = `${Math.max(1050, 120 + n * 105)}px`; // blokken even breed houden bij een langere dag
     grid.innerHTML = SESSIES.length ? html : '<div class="empty">Er staan nog geen sessies in het programma.</div>';
   }
 
@@ -1003,6 +1004,8 @@
         d = clone(d);
         (STD.wijzigingen || []).filter(w => w.versie > (d.versie || 1)).forEach(w => {
           Object.entries(w.sessies || {}).forEach(([id, velden]) => { const x = d.sessies?.find(s => s.id === id); if (x) Object.assign(x, velden); });
+          (w.nieuweZalen || []).forEach(({ positie, ...z }) => { d.zalen = d.zalen || []; if (!d.zalen.some(y => y.naam === z.naam)) d.zalen.splice(positie ?? d.zalen.length, 0, z); });
+          (w.nieuweSessies || []).forEach(n => { d.sessies = d.sessies || []; if (!d.sessies.some(y => y.id === n.id)) d.sessies.push(clone(n)); });
         });
         d.versie = STD.versie;
       } else if (verouderd) {
