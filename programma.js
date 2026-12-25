@@ -1,7 +1,7 @@
 // Programma Rijke Taal Congres 2027, overgenomen uit "Programma rijke taal congres 2027.pdf" (leidend document).
 // Wordt gebruikt zolang er nog geen nieuwere versie online staat, en als basis voor de lokale versie.
 window.STANDAARD_PROGRAMMA = {
- "versie": 3,
+ "versie": 4,
  "info": {
   "naam": "Rijke Taal Congres 2027",
   "ondertitel": "Taal is van ons allemaal",
@@ -337,7 +337,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "11:45",
    "titel": "De kracht van inclusieve kinderboeken",
    "type": "Workshop",
-   "spreker": "Rigoberta Meija Sian",
+   "spreker": "Rigoberta Mejia Sian",
    "doelgroep": "iedereen",
    "sprekerDetail": "Rigoberta Mejia Sian",
    "beschrijving": "Tijdens deze workshop verkennen we de kracht van inclusieve kinderboeken. Rigoberta Mejia Sian (juf Rigoberta) vertelt over verschillende diversiteitsfactoren en geeft daarbij tal van boekentips om boeken breder in te zetten tijdens jouw lessen. De focus ligt op het belang van ‘spiegels en ramen’ in literatuur: boeken waarin kinderen zich herkennen (spiegels) en boeken die hen introduceren in nieuwe werelden en onderwerpen (ramen). Tijdens de workshop ga je zelf aan de slag met het analyseren van kinderboeken. De workshop is geschikt voor onderwijsprofessionals van groep 1 t/m 8 die inclusiever willen werken met boeken."
@@ -350,7 +350,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "12:45",
    "titel": "De kracht van inclusieve kinderboeken",
    "type": "Workshop",
-   "spreker": "Rigoberta Meija Sian",
+   "spreker": "Rigoberta Mejia Sian",
    "doelgroep": "iedereen",
    "sprekerDetail": "Rigoberta Mejia Sian",
    "beschrijving": "Tijdens deze workshop verkennen we de kracht van inclusieve kinderboeken. Rigoberta Mejia Sian (juf Rigoberta) vertelt over verschillende diversiteitsfactoren en geeft daarbij tal van boekentips om boeken breder in te zetten tijdens jouw lessen. De focus ligt op het belang van ‘spiegels en ramen’ in literatuur: boeken waarin kinderen zich herkennen (spiegels) en boeken die hen introduceren in nieuwe werelden en onderwerpen (ramen). Tijdens de workshop ga je zelf aan de slag met het analyseren van kinderboeken. De workshop is geschikt voor onderwijsprofessionals van groep 1 t/m 8 die inclusiever willen werken met boeken."
@@ -454,7 +454,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "15:30",
    "titel": "Leesclub van leesbevorderaars",
    "type": "Workshop",
-   "spreker": "Geert Vermeegen en Rigoberta Meija Sian",
+   "spreker": "Geert Vermeegen en Rigoberta Mejia Sian",
    "doelgroep": "iedereen",
    "sprekerDetail": "Rigoberta Mejia Sian en Geert Vermeegen",
    "beschrijving": "Wat 4 jaar geleden begonnen als een spontaan kopje koffie bovenin de Utrechtse Kinderboekenwinkel is doorontwikkeld tot een landelijk initiatief: de leesclub van leesbevorderaars. Ontmoet Geert Vermeegen en Rigoberta Meija Sian. De grondleggers en initiatiefnemers van een steeds groter wordende community.\n\nLaat je inspireren en meenemen in hun verhaal. Laat je door Geert en Rigoberta meenemen in interactieve werkvormen en praktische casussen. Daar wil je bij zijn. Volg alvast @leesclubvanleesbevorderaars op instagram"
@@ -517,7 +517,7 @@ window.STANDAARD_PROGRAMMA = {
    "zaal": "Dock 7",
    "start": "11:00",
    "eind": "11:45",
-   "titel": "Samen taal versterken door Staalwerk – voor ieder kind!",
+   "titel": "Samen taal versterken met Staalwerk – voor ieder kind!",
    "type": "Workshop",
    "spreker": "Mariëlle Laan, Hogeschool Rotterdam",
    "doelgroep": "op_oop",
@@ -558,7 +558,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "14:45",
    "titel": "Taal geven aan het jonge kind",
    "type": "Workshop",
-   "spreker": "Martine en Jet, Hogeschool Rotterdam",
+   "spreker": "Martine van der Pluijm en Jet Groeneveld, Hogeschool Rotterdam",
    "doelgroep": "op_oop",
    "sprekerDetail": "Martine van der Pluijm – Hogeschool Rotterdam en Jet Groeneveld – De Klimop",
    "beschrijving": "In deze sessie gaan we met je in gesprek over de vraag hoe we met elkaar meer taal kunnen geven aan jonge kinderen. We geven je een inkijkje in de master Jonge Kind waar Jet en Martine elkaar leerden kennen. In deze master heeft het bijdragen aan de taal van kinderen een belangrijke plek. Martine introduceert een theoretische bril om anders naar kinderen te kijken, namelijk vanuit de verschillende contexten waarin kinderen taal leren. Jet doet verslag van het onderzoek dat ze deed tijdens deze opleiding. Zij ging met de contextuele bril van de master aan de slag met collega’s uit haar team, op zoek naar manieren om de woordenschat van meertalige kinderen te vergroten door de thuistalen van kinderen te verkennen en in te zetten. Dit leverde een mooie verdieping op van hun praktijk die meertalige kinderen meer taal geeft."
@@ -621,7 +621,7 @@ window.STANDAARD_PROGRAMMA = {
    "zaal": "Dock 8",
    "start": "14:30",
    "eind": "15:30",
-   "titel": "Literair historisch redeneren",
+   "titel": "Literatuurhistorisch redeneren",
    "type": "Workshop",
    "spreker": "Pim Helm (Thomas More)",
    "doelgroep": "op_oop",
@@ -673,12 +673,12 @@ window.STANDAARD_PROGRAMMA = {
    "zaal": "Dock 9",
    "start": "14:45",
    "eind": "15:30",
-   "titel": "Literaire basisschool",
-   "type": "Kennissessie",
+   "titel": "De Literaire Basisschool: waar verhalen tot leven komen",
+   "type": "Workshop",
    "spreker": "Mariska Daalhuizen (Gouden Griffel)",
    "doelgroep": "op_oop",
    "sprekerDetail": "Mariska Daalhuizen – De Gouden Griffel",
-   "beschrijving": "Mariska Daalhuizen, directeur van literaire basisschool De Gouden Griffel, laat zien hoe de leesformule de kern vormt voor de schoolvisie en de invulling van het onderwijs."
+   "beschrijving": "Hoe ontwikkel je leerlingen die niet alleen goed kunnen lezen, maar ook kritisch denken, verbanden leggen en betekenis geven aan de wereld om hen heen? Op De Gouden Griffel staat literatuur centraal als motor voor taalontwikkeling, kennisopbouw en persoonsvorming.\n\nVan groep 1 tot en met groep 8 werken we met rijke kinderboeken als uitgangspunt voor ons onderwijs. Rondom verhalen ontwerpen we inspirerende lessen zoals literaire ontwikkelingslessen, taaldenkgesprekken, filosoferen, debatteren, creatief schrijven, burgerschapsonderwijs en digitale geletterdheid.\n\nLiteratuur wordt bij ons niet alleen gelezen, maar beleefd. Leerlingen onderzoeken thema's uit boeken, maken, ontdekken en ervaren. Zo verbinden we taal met de echte wereld en vergroten we het leesplezier én het diep tekstbegrip.\n\nTijdens deze workshop laten wij zien hoe wij door middel van een samenhangend curriculum werken aan literaire competentie, diep tekstbegrip en ervaringsgericht leren. We delen praktische voorbeelden, lesontwerpen en inspirerende werkvormen die direct toepasbaar zijn in de onderwijspraktijk."
   },
   {
    "id": "s37",
@@ -896,10 +896,10 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "15:15",
    "titel": "Taal in de gymzaal",
    "type": "Workshop",
-   "spreker": "",
+   "spreker": "Nick Keijser",
    "doelgroep": "beweging",
-   "sprekerDetail": "",
-   "beschrijving": "Informatie volgt"
+   "sprekerDetail": "Nick Keijser",
+   "beschrijving": "Hoe help je leerlingen ontdekken wie en hoe ze zijn als beweger en wat bewegen voor hen betekent? Beweegidentiteit is een belangrijk onderdeel van het doeldomein betrokken bewegen. Taal(ontwikkeling) speelt daarbij een essentiële rol.\n\nIn deze workshop ontdek je hoe je met behulp van de DVD-reflectievragen (Wat doe ik? Wat voel ik? Wat denk ik?) leerlingen bewust kunt maken van hun eigen beweegidentiteit. Door middel van praktische werkvormen, zoals de inzet van een iPad, het klassenboek, de emoji-meter en juniorcoaches, leer je hoe je taalontwikkeling en beweegidentiteit kunt verbinden in je gymlessen.\n\nVan bewust beleven naar verwoorden en betekenis geven aan bewegen!"
   },
   {
    "id": "s54",
@@ -932,7 +932,7 @@ window.STANDAARD_PROGRAMMA = {
    "nr": "56",
    "zaal": "Dock 16",
    "start": "14:00",
-   "eind": "14:30",
+   "eind": "15:00",
    "titel": "Gesprekken voeren om te leren",
    "type": "Interactieve lezing",
    "spreker": "Hanna Kuijs",
@@ -1169,7 +1169,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "14:15",
    "titel": "Taal als sleutel tot de wereld",
    "type": "Masterclass",
-   "spreker": "Wendy van der Aa",
+   "spreker": "Wendie van der Aa",
    "doelgroep": "op_oop",
    "sprekerDetail": "Wendie van der Aa",
    "beschrijving": "Goed onderwijs gaat verder dan kennis alleen: het raakt leerlingen en opent hun blik op de wereld. Taal is daarbij geen losstaand vak, maar het instrument waarmee kinderen de wereld leren begrijpen. Daarom is het zo belangrijk om lezen, spreken en schrijven te verbinden met rijke inhoud. Mondelinge en schriftelijke taalvaardigheid verdienen een prominente plek, als bouwstenen voor dieper denken en beter begrip. Jeugdliteratuur is daarbij het middel om kennis op te bouwen en grip op de wereld te krijgen.\n\nIn deze masterclass ontdek je hoe je dat in jouw klas vormgeeft en welke kansen de nieuwe kerndoelen jou daarvoor bieden. Je gaat naar huis met werkvormen die je meteen kunt inzetten."
@@ -1182,7 +1182,7 @@ window.STANDAARD_PROGRAMMA = {
    "eind": "15:30",
    "titel": "Taal als sleutel tot de wereld",
    "type": "Masterclass",
-   "spreker": "Wendy van der Aa",
+   "spreker": "Wendie van der Aa",
    "doelgroep": "op_oop",
    "sprekerDetail": "Wendie van der Aa",
    "beschrijving": "Goed onderwijs gaat verder dan kennis alleen: het raakt leerlingen en opent hun blik op de wereld. Taal is daarbij geen losstaand vak, maar het instrument waarmee kinderen de wereld leren begrijpen. Daarom is het zo belangrijk om lezen, spreken en schrijven te verbinden met rijke inhoud. Mondelinge en schriftelijke taalvaardigheid verdienen een prominente plek, als bouwstenen voor dieper denken en beter begrip. Jeugdliteratuur is daarbij het middel om kennis op te bouwen en grip op de wereld te krijgen.\n\nIn deze masterclass ontdek je hoe je dat in jouw klas vormgeeft en welke kansen de nieuwe kerndoelen jou daarvoor bieden. Je gaat naar huis met werkvormen die je meteen kunt inzetten."
@@ -1264,6 +1264,52 @@ window.STANDAARD_PROGRAMMA = {
    "doelgroep": "oop",
    "sprekerDetail": "Buro Schoolwerk",
    "beschrijving": "In deze workshop leer je met andere ogen kijken naar gedrag van jonge kinderen. Een kind dat snel boos wordt, zich terugtrekt, overal tussendoor praat, moeilijk kan wachten of niet mee lijkt te doen, doet dat niet zomaar. Achter gedrag kan van alles schuilgaan: moeite met prikkelverwerking, taal, contact maken, emotieregulatie of veranderingen in de dag. Je krijgt herkenbare inzichten in verschillen tussen kinderen en ontdekt welke signalen vragen om extra aandacht of afstemming. Daarbij oefen je hoe je rustig en passend reageert: eerst kijken wat een kind nodig heeft, contact maken en vervolgens duidelijkheid of ondersteuning bieden. Zo voorkom je dat gedrag onnodig escaleert en help je kinderen zich gezien, begrepen en veilig te voelen."
+  }
+ ],
+ "wijzigingen": [
+  {
+   "versie": 4,
+   "omschrijving": "Programma-update december 2026",
+   "sessies": {
+    "s11a": {
+     "spreker": "Rigoberta Mejia Sian"
+    },
+    "s11b": {
+     "spreker": "Rigoberta Mejia Sian"
+    },
+    "s19": {
+     "spreker": "Geert Vermeegen en Rigoberta Mejia Sian"
+    },
+    "s24": {
+     "titel": "Samen taal versterken met Staalwerk – voor ieder kind!"
+    },
+    "s27": {
+     "spreker": "Martine van der Pluijm en Jet Groeneveld, Hogeschool Rotterdam"
+    },
+    "s32": {
+     "titel": "Literatuurhistorisch redeneren"
+    },
+    "s36": {
+     "titel": "De Literaire Basisschool: waar verhalen tot leven komen",
+     "type": "Workshop",
+     "sprekerDetail": "Mariska Daalhuizen – De Gouden Griffel",
+     "beschrijving": "Hoe ontwikkel je leerlingen die niet alleen goed kunnen lezen, maar ook kritisch denken, verbanden leggen en betekenis geven aan de wereld om hen heen? Op De Gouden Griffel staat literatuur centraal als motor voor taalontwikkeling, kennisopbouw en persoonsvorming.\n\nVan groep 1 tot en met groep 8 werken we met rijke kinderboeken als uitgangspunt voor ons onderwijs. Rondom verhalen ontwerpen we inspirerende lessen zoals literaire ontwikkelingslessen, taaldenkgesprekken, filosoferen, debatteren, creatief schrijven, burgerschapsonderwijs en digitale geletterdheid.\n\nLiteratuur wordt bij ons niet alleen gelezen, maar beleefd. Leerlingen onderzoeken thema's uit boeken, maken, ontdekken en ervaren. Zo verbinden we taal met de echte wereld en vergroten we het leesplezier én het diep tekstbegrip.\n\nTijdens deze workshop laten wij zien hoe wij door middel van een samenhangend curriculum werken aan literaire competentie, diep tekstbegrip en ervaringsgericht leren. We delen praktische voorbeelden, lesontwerpen en inspirerende werkvormen die direct toepasbaar zijn in de onderwijspraktijk."
+    },
+    "s53": {
+     "spreker": "Nick Keijser",
+     "sprekerDetail": "Nick Keijser",
+     "beschrijving": "Hoe help je leerlingen ontdekken wie en hoe ze zijn als beweger en wat bewegen voor hen betekent? Beweegidentiteit is een belangrijk onderdeel van het doeldomein betrokken bewegen. Taal(ontwikkeling) speelt daarbij een essentiële rol.\n\nIn deze workshop ontdek je hoe je met behulp van de DVD-reflectievragen (Wat doe ik? Wat voel ik? Wat denk ik?) leerlingen bewust kunt maken van hun eigen beweegidentiteit. Door middel van praktische werkvormen, zoals de inzet van een iPad, het klassenboek, de emoji-meter en juniorcoaches, leer je hoe je taalontwikkeling en beweegidentiteit kunt verbinden in je gymlessen.\n\nVan bewust beleven naar verwoorden en betekenis geven aan bewegen!"
+    },
+    "s56": {
+     "eind": "15:00"
+    },
+    "s74": {
+     "spreker": "Wendie van der Aa"
+    },
+    "s75": {
+     "spreker": "Wendie van der Aa"
+    }
+   }
   }
  ]
 };

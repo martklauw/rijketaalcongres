@@ -30,6 +30,7 @@
     d = d || {};
     const STD = window.STANDAARD_PROGRAMMA;
     d.versie = d.versie || 1;
+    delete d.wijzigingen; // bijwerklijst hoort alleen in programma.js, niet in de database
     d.info = Object.assign({ naam: 'Congres', ondertitel: '', datum: '', locatie: '', intro: '', nb: STD.info?.nb || '' }, d.info || {});
     delete d.info.overOns;
     if (!Array.isArray(d.doelgroepen) || !d.doelgroepen.length) d.doelgroepen = clone(STD.doelgroepen || []);
@@ -432,7 +433,7 @@
     const lijst = SESSIES.filter(s => !zq || s.zoek.includes(zq));
     const typeOpts = sel => data.typen.map(t => `<option ${t.naam === sel ? 'selected' : ''}>${esc(t.naam)}</option>`).join('');
     el.innerHTML = `
-      ${Cloud.enabled && (Cloud.remoteEmpty() || verouderd) ? `<div class="alert">${verouderd ? 'Online staat nog het oude programma. Bezoekers zien al het nieuwe programma uit het programmaboekje (PDF); zet het online om het definitief te maken. Datum en locatie blijven behouden.' : 'Het programma staat nog niet online; bezoekers zien nu het standaardprogramma.'} <button class="btn small primary" data-publish>Nu online zetten</button></div>` : ''}
+      ${Cloud.enabled && (Cloud.remoteEmpty() || verouderd) ? `<div class="alert">${verouderd ? 'Er is een bijgewerkte versie van het programma (wijzigingen uit het nieuwste programmaboekje). Bezoekers zien die al; zet hem online om hem definitief te maken. Jullie eigen aanpassingen blijven behouden.' : 'Het programma staat nog niet online; bezoekers zien nu het standaardprogramma.'} <button class="btn small primary" data-publish>Nu online zetten</button></div>` : ''}
       ${!Cloud.enabled ? '<div class="alert">Lokale versie: wijzigingen worden alleen in deze browser bewaard. Open de online versie om voor iedereen te publiceren.</div>' : ''}
       <div class="beheer">
         <section class="card">
@@ -997,8 +998,15 @@
     onData(d) {
       const STD = window.STANDAARD_PROGRAMMA;
       verouderd = !!d && (d.versie || 1) < (STD.versie || 1);
-      if (verouderd) {
-        // Nieuw programma (PDF) vervangt de oude online versie; zelf ingevulde datum en locatie blijven behouden.
+      if (verouderd && (d.versie || 1) >= 3) {
+        // Bijwerken: alleen de velden uit de bijwerklijst aanpassen; eigen aanpassingen online blijven behouden.
+        d = clone(d);
+        (STD.wijzigingen || []).filter(w => w.versie > (d.versie || 1)).forEach(w => {
+          Object.entries(w.sessies || {}).forEach(([id, velden]) => { const x = d.sessies?.find(s => s.id === id); if (x) Object.assign(x, velden); });
+        });
+        d.versie = STD.versie;
+      } else if (verouderd) {
+        // Oude opzet: nieuw programma vervangt de online versie; zelf ingevulde datum en locatie blijven behouden.
         const nieuw = clone(STD);
         ['datum', 'locatie'].forEach(k => { if (d.info?.[k]) nieuw.info[k] = d.info[k]; });
         d = nieuw;
